@@ -8,17 +8,21 @@ if (menuToggle && navLinks) {
     });
 }
 
-// SMOOTH SCROLL (FULLY FIXED)
+document.querySelectorAll("#nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        if (navLinks) navLinks.classList.remove("active");
+    });
+});
+
+// SMOOTH SCROLL
 document.querySelectorAll("a[href^='#']").forEach(anchor => {
     anchor.addEventListener("click", function (e) {
         const targetId = this.getAttribute("href");
 
-        // ignore empty links
         if (!targetId || targetId === "#") return;
 
         const target = document.querySelector(targetId);
 
-        // stop if section doesn't exist
         if (!target) return;
 
         e.preventDefault();
@@ -28,7 +32,6 @@ document.querySelectorAll("a[href^='#']").forEach(anchor => {
             block: "start"
         });
 
-        // close mobile menu safely
         if (navLinks) navLinks.classList.remove("active");
     });
 });
@@ -48,11 +51,7 @@ function showCards() {
     });
 }
 
-// run on scroll
 window.addEventListener("scroll", showCards);
-
-// run on load
 window.addEventListener("load", showCards);
 
-// ✅ ALSO trigger immediately (fix delay)
 showCards();
