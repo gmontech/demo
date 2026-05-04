@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tron Game</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">TRON</div>
+
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+
+    <ul id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#team">Our Team</a></li>
+    </ul>
+</nav>
+
+<!-- HERO + GAMEPLAY COMBINED -->
+<section class="hero" id="home">
+    <div class="overlay"></div>
+
+    <!-- HERO TEXT -->
+    <div class="hero-content">
+        <h1>TRON</h1>
+        <h2>Get ready for a neon blast!</h2>
+        <p>
+            A fast-paced 2D light cycle battle built with Pygame.
+            Outmaneuver your opponent, trap them with your trail,
+            and survive as long as possible in a glowing digital arena.
+        </p>
+    </div>
+
+    <!-- GAMEPLAY -->
+    <div class="gameplay">
+        <h2 class="title">GAME PLAY</h2>
+
+        <div class="cards">
+            <div class="card">
+                <div class="icon">👥</div>
+                <p>Challenge your friend in intense 2-player battles.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">⚡</div>
+                <p>Quick reflexes and strategy decide who wins.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🛡️</div>
+                <p>Avoid crashing into walls or trails.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🔄</div>
+                <p>Restart and jump back into action!</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT / SUMMARY SECTION -->
+<section class="about" id="about">
+    <div class="about-preview">
+        <div class="preview-frame">
+            <img src="images/preview.gif" alt="Tron gameplay preview" class="preview-gif">
+        </div>
+    </div>
+
+    <div class="about-content">
+        <h1 class="tron-title">TRON</h1>
+
+        <p class="tron-text">
+            Tron 2D Versus Game is a fast-paced two-player arcade experience inspired by the
+            classic Tron light cycle battles. Built with Pygame in Python, it brings retro
+            neon visuals and competitive gameplay into a sleek 2D arena.
+            <br><br>
+            Each player controls a light bike that leaves a glowing trail behind. The goal is
+            simple but intense: avoid crashing into walls, your own trail, or your opponent's
+            trail while trying to trap the other player.
+            <br><br>
+            With quick movement, sharp reflexes, vibrant effects, and instant rematches, every
+            round feels exciting, competitive, and nostalgic.
+        </p>
+    </div>
+</section>
+
+<!-- TEAM SECTION -->
+<section class="team" id="team">
+    <h2 class="team-title">MEET THE TEAM</h2>
+
+    <div class="team-container">
+        <div class="team-card">
+            <div class="card-box"></div>
+            <h3>LEADER</h3>
+        </div>
+
+        <div class="team-card">
+            <div class="card-box assistant-photo"></div>
+            <h3>ASSISTANT</h3>
+        </div>
+
+        <div class="team-card">
+            <div class="card-box"></div>
+            <h3>CO ASSISTANT</h3>
+        </div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
